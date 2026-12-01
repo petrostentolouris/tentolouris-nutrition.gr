@@ -1064,3 +1064,5 @@ img{max-width:100%}
 .mcmp .vs-new li b .forever .zoi{font-size:1.3em!important}
 @media (max-width:980px){.hgx .hbg{background-size:cover!important;background-position:30% 20%!important;opacity:.22!important}}
 @media (max-width:600px){#services{padding-bottom:40px!important}}
+.lang-mob{display:none}
+@media(max-width:980px){.lang-mob{display:inline-flex;align-items:center;text-decoration:none;font-size:13px;font-weight:700;letter-spacing:.06em;color:#4B5A3C;padding:6px 10px;border-radius:999px;margin-left:auto}.lang-desk{display:none!important}}
