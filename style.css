@@ -1073,6 +1073,6 @@ img{max-width:100%}
 .wm{min-width:0;flex:1 1 0;gap:10px}
 .wm b{font-size:15px;letter-spacing:.02em;white-space:nowrap}
 .lang-mob{flex:none;margin-left:auto;white-space:nowrap}
-.nv .lang,.nv .lang-desk{display:none!important}
+.nv a.lk.lang-desk,.nv a.lk.lang{display:none!important}
 }
 @media(max-width:380px){.wm b{font-size:13px}.wm img{width:34px;height:34px}}
